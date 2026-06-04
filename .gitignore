@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+
+application.properties
+
+node_modules/
+dist/
+.env
